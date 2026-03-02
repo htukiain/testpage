@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — GrowthCo</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;1,9..144,300&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .contact-form-section {
+    background: var(--white);
+    padding: 6rem 5%;
+  }
+  .contact-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+  .contact-info h2 {
+    margin-bottom: 1.5rem;
+  }
+  .contact-info p {
+    font-size: 1.05rem;
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+  }
+  .contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  .contact-icon {
+    font-size: 1.5rem;
+    color: var(--orange);
+    flex-shrink: 0;
+  }
+  .contact-item-content h3 {
+    font-family: 'Fraunces', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+  }
+  .contact-item-content p {
+    font-size: 0.95rem;
+    color: var(--muted);
+    margin: 0;
+  }
+  .contact-item-content a {
+    color: var(--orange);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .contact-item-content a:hover {
+    color: var(--orange-light);
+  }
+  .contact-form {
+    background: var(--cream);
+    padding: 3rem;
+    border-radius: 2px;
+    border: 1px solid var(--border);
+  }
+  .form-group {
+    margin-bottom: 1.5rem;
+  }
+  .form-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    width: 100%;
+    padding: 0.875rem 1rem;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+    color: var(--ink);
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    transition: border-color 0.2s;
+  }
+  .form-group input:focus,
+  .form-group textarea:focus,
+  .form-group select:focus {
+    outline: none;
+    border-color: var(--orange);
+  }
+  .form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+  }
+  .form-submit {
+    width: 100%;
+    padding: 1rem 2rem;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--white);
+    background: var(--orange);
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .form-submit:hover {
+    background: var(--orange-light);
+  }
+  @media (max-width: 768px) {
+    .contact-inner {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">Growth<span>Co</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="contact-fi.html" style="color: var(--orange);">FI</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Get in touch</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" style="min-height: 70vh;">
+  <div>
+    <div class="hero-eyebrow">Get In Touch</div>
+    <h1>Let's start<br><em>a conversation.</em></h1>
+    <p>Whether you're looking for investment, exploring partnership opportunities, or just want to learn more about what we do, we'd love to hear from you.</p>
+  </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="contact-form-section fade-in">
+  <div class="contact-inner">
+    <div class="contact-info">
+      <div class="section-eyebrow">Contact Us</div>
+      <h2>Ready to grow together?</h2>
+      <p>We're always interested in meeting ambitious founders and management teams. Fill out the form and we'll get back to you within 48 hours.</p>
+      
+      <div class="contact-details">
+        <div class="contact-item">
+          <div class="contact-icon">📧</div>
+          <div class="contact-item-content">
+            <h3>Email</h3>
+            <p><a href="mailto:info@growthco.example">info@growthco.example</a></p>
+          </div>
+        </div>
+        
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div class="contact-item-content">
+            <h3>Phone</h3>
+            <p>+1 (555) 123-4567</p>
+          </div>
+        </div>
+        
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div class="contact-item-content">
+            <h3>Office</h3>
+            <p>123 Business Street<br>Financial District<br>City, State 12345</p>
+          </div>
+        </div>
+        
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div class="contact-item-content">
+            <h3>Business Hours</h3>
+            <p>Monday - Friday<br>9:00 AM - 5:00 PM</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="contact-form">
+      <form action="#" method="POST">
+        <div class="form-group">
+          <label for="name">Full Name *</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="company">Company Name</label>
+          <input type="text" id="company" name="company">
+        </div>
+        
+        <div class="form-group">
+          <label for="role">Your Role</label>
+          <input type="text" id="role" name="role" placeholder="e.g., CEO, Founder, CFO">
+        </div>
+        
+        <div class="form-group">
+          <label for="inquiry">Inquiry Type *</label>
+          <select id="inquiry" name="inquiry" required>
+            <option value="">Select an option</option>
+            <option value="investment">Seeking Investment</option>
+            <option value="partnership">Partnership Opportunity</option>
+            <option value="general">General Inquiry</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        
+        <div class="form-group">
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" required placeholder="Tell us about your company and what you're looking for..."></textarea>
+        </div>
+        
+        <button type="submit" class="form-submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH PREVIEW -->
+<section class="approach fade-in">
+  <div class="approach-inner">
+    <div class="approach-header">
+      <div class="section-eyebrow">What Happens Next</div>
+      <h2>Our process is straightforward.</h2>
+      <p>We believe in transparency and efficiency. Here's what you can expect after reaching out.</p>
+    </div>
+    <div class="approach-cards">
+      <div class="approach-card">
+        <div class="card-num">01</div>
+        <div class="card-sub">Initial Contact</div>
+        <div class="card-title">We Review Your Inquiry</div>
+        <p>Our team reviews your submission within 48 hours. We'll reach out to schedule an initial conversation if there's potential alignment.</p>
+      </div>
+      <div class="approach-card">
+        <div class="card-num">02</div>
+        <div class="card-sub">Discovery Call</div>
+        <div class="card-title">Getting to Know Each Other</div>
+        <p>We'll have an informal conversation to understand your business, goals, and challenges. This is also your chance to learn more about how we work.</p>
+      </div>
+      <div class="approach-card">
+        <div class="card-num">03</div>
+        <div class="card-sub">Next Steps</div>
+        <div class="card-title">Moving Forward Together</div>
+        <p>If there's mutual interest, we'll outline next steps. This might include deeper due diligence, meeting the broader team, or discussing partnership terms.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quotes">
+  <div class="quotes-inner">
+    <div class="quote-text">"From our first conversation, it was clear that GrowthCo understood our vision and had the expertise to help us achieve it."</div>
+    <div class="quote-author">Founder — Portfolio Company</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span>© 2025 GrowthCo. All rights reserved.</span>
+  <span>
+    <a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="index.html">growthco.example</a>
+  </span>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>

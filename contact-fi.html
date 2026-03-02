@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yhteystiedot — GrowthCo</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;1,9..144,300&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .contact-form-section {
+    background: var(--white);
+    padding: 6rem 5%;
+  }
+  .contact-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+  .contact-info h2 {
+    margin-bottom: 1.5rem;
+  }
+  .contact-info p {
+    font-size: 1.05rem;
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+  }
+  .contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  .contact-icon {
+    font-size: 1.5rem;
+    color: var(--orange);
+    flex-shrink: 0;
+  }
+  .contact-item-content h3 {
+    font-family: 'Fraunces', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+  }
+  .contact-item-content p {
+    font-size: 0.95rem;
+    color: var(--muted);
+    margin: 0;
+  }
+  .contact-item-content a {
+    color: var(--orange);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .contact-item-content a:hover {
+    color: var(--orange-light);
+  }
+  .contact-form {
+    background: var(--cream);
+    padding: 3rem;
+    border-radius: 2px;
+    border: 1px solid var(--border);
+  }
+  .form-group {
+    margin-bottom: 1.5rem;
+  }
+  .form-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    width: 100%;
+    padding: 0.875rem 1rem;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+    color: var(--ink);
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    transition: border-color 0.2s;
+  }
+  .form-group input:focus,
+  .form-group textarea:focus,
+  .form-group select:focus {
+    outline: none;
+    border-color: var(--orange);
+  }
+  .form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+  }
+  .form-submit {
+    width: 100%;
+    padding: 1rem 2rem;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--white);
+    background: var(--orange);
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .form-submit:hover {
+    background: var(--orange-light);
+  }
+  @media (max-width: 768px) {
+    .contact-inner {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index-fi.html" class="nav-logo">Growth<span>Co</span></a>
+  <ul class="nav-links">
+    <li><a href="index-fi.html">Etusivu</a></li>
+    <li><a href="about-fi.html">Meistä</a></li>
+    <li><a href="portfolio-fi.html">Portfolio</a></li>
+    <li><a href="contact-fi.html">Yhteystiedot</a></li>
+    <li><a href="contact.html" style="color: var(--orange);">EN</a></li>
+  </ul>
+  <a href="contact-fi.html" class="nav-cta">Ota yhteyttä</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" style="min-height: 70vh;">
+  <div>
+    <div class="hero-eyebrow">Ota Yhteyttä</div>
+    <h1>Aloitetaan<br><em>keskustelu.</em></h1>
+    <p>Olitpa etsimässä sijoitusta, tutkimassa kumppanuusmahdollisuuksia tai vain haluamassa oppia lisää toiminnastamme, haluamme kuulla sinusta.</p>
+  </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="contact-form-section fade-in">
+  <div class="contact-inner">
+    <div class="contact-info">
+      <div class="section-eyebrow">Ota Yhteyttä</div>
+      <h2>Valmis kasvamaan yhdessä?</h2>
+      <p>Olemme aina kiinnostuneita tapaamaan kunnianhimoisia perustajia ja johtoryhmiä. Täytä lomake ja palaamme asiaan 48 tunnin kuluessa.</p>
+      
+      <div class="contact-details">
+        <div class="contact-item">
+          <div class="contact-icon">📧</div>
+          <div class="contact-item-content">
+            <h3>Sähköposti</h3>
+            <p><a href="mailto:info@growthco.example">info@growthco.example</a></p>
+          </div>
+        </div>
+        
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div class="contact-item-content">
+            <h3>Puhelin</h3>
+            <p>+358 (0)10 123 4567</p>
+          </div>
+        </div>
+        
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div class="contact-item-content">
+            <h3>Toimisto</h3>
+            <p>Esimerkkikatu 123<br>Liikekeskus<br>00100 Helsinki</p>
+          </div>
+        </div>
+        
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div class="contact-item-content">
+            <h3>Aukioloajat</h3>
+            <p>Maanantai - Perjantai<br>9:00 - 17:00</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="contact-form">
+      <form action="#" method="POST">
+        <div class="form-group">
+          <label for="name">Koko Nimi *</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="email">Sähköpostiosoite *</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="company">Yrityksen Nimi</label>
+          <input type="text" id="company" name="company">
+        </div>
+        
+        <div class="form-group">
+          <label for="role">Roolisi</label>
+          <input type="text" id="role" name="role" placeholder="esim. Toimitusjohtaja, Perustaja, Talousjohtaja">
+        </div>
+        
+        <div class="form-group">
+          <label for="inquiry">Yhteydenoton Tyyppi *</label>
+          <select id="inquiry" name="inquiry" required>
+            <option value="">Valitse vaihtoehto</option>
+            <option value="investment">Etsimässä Sijoitusta</option>
+            <option value="partnership">Kumppanuusmahdollisuus</option>
+            <option value="general">Yleinen Kysely</option>
+            <option value="other">Muu</option>
+          </select>
+        </div>
+        
+        <div class="form-group">
+          <label for="message">Viesti *</label>
+          <textarea id="message" name="message" required placeholder="Kerro yrityksestäsi ja mitä etsit..."></textarea>
+        </div>
+        
+        <button type="submit" class="form-submit">Lähetä Viesti</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH PREVIEW -->
+<section class="approach fade-in">
+  <div class="approach-inner">
+    <div class="approach-header">
+      <div class="section-eyebrow">Mitä Tapahtuu Seuraavaksi</div>
+      <h2>Prosessimme on suoraviivainen.</h2>
+      <p>Uskomme läpinäkyvyyteen ja tehokkuuteen. Tässä mitä voit odottaa yhteydenoton jälkeen.</p>
+    </div>
+    <div class="approach-cards">
+      <div class="approach-card">
+        <div class="card-num">01</div>
+        <div class="card-sub">Ensimmäinen Yhteydenotto</div>
+        <div class="card-title">Käymme Läpi Kyselysi</div>
+        <p>Tiimimme käy läpi lähetyksesi 48 tunnin kuluessa. Otamme yhteyttä alustavaa keskustelua varten, jos on potentiaalista yhteensopivuutta.</p>
+      </div>
+      <div class="approach-card">
+        <div class="card-num">02</div>
+        <div class="card-sub">Tutustumispuhelu</div>
+        <div class="card-title">Tutustuminen Toisiimme</div>
+        <p>Käymme epävirallisen keskustelun ymmärtääksemme liiketoimintaasi, tavoitteitasi ja haasteita. Tämä on myös tilaisuutesi oppia lisää työskentelytavoistamme.</p>
+      </div>
+      <div class="approach-card">
+        <div class="card-num">03</div>
+        <div class="card-sub">Seuraavat Askeleet</div>
+        <div class="card-title">Eteneminen Yhdessä</div>
+        <p>Jos on molemminpuolista kiinnostusta, hahmottelemme seuraavat askeleet. Tämä voi sisältää syvempää due diligence -tarkastelua, laajemman tiimin tapaamista tai kumppanuusehtojen keskustelua.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quotes">
+  <div class="quotes-inner">
+    <div class="quote-text">"Ensimmäisestä keskustelusta lähtien oli selvää, että GrowthCo ymmärsi visiomme ja heillä oli asiantuntemus auttaa meitä saavuttamaan se."</div>
+    <div class="quote-author">Perustaja — Portfolioyhtiö</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span>© 2025 GrowthCo. Kaikki oikeudet pidätetään.</span>
+  <span>
+    <a href="#">Tietosuojakäytäntö</a> &nbsp;·&nbsp; <a href="index-fi.html">growthco.example</a>
+  </span>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
